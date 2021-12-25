@@ -10,3 +10,14 @@
 7. Da li zelite da aplikacija bude multilingualna, ako da koje jezike zelite da aplikacija moze imati?
 8. Da li zelite da imate dvije vrste kupaca, tj. kupce koji su tu kao gosti i kupce koji su unijeli svoje podatke i kreirali svoj racun i oni mogu narucivati knjige, ili zelite da imate samo goste i da gosti unose podatke tek kada zele da naruce knjigu?
 9. Da li vi imate jos koji zahtijev da aplikacija ispunjava?
+
+### Odgovori:
+1. Aplikacija je namjenjena za upravljanje jednom knjizarom.
+2. Knjizara ima i pored knjiga dodatne proizvode kao što su neke figure, sveske, skolski pribor, ...
+3. Aplikacija treba biti namjenjena kupcima. 
+4. Osim tih nabrojanih nije potrebno implementirati dodatne pretrage.
+5. Potrebno je implementirati jos dodavanje/brisanje artikla (bilo kojeg osim knjige). 
+6. Svaki korisnik treba biti u mogućnosti vidjeti svoj profil i editovati podatke. U obavezne podatke spadaju ime, prezime, mail, username i password.
+7. Aplikacija treba biti na 2 jezika (engleski i bhs).
+8. Da, aplikacija treba da ima 2 vrste kupaca goste i login-ovane korisnike tj. Vas prvi slucaj koji ste naveli.
+9. Na početnom prozoru za prijavu moraju biti polja za unos username i passworda. 
